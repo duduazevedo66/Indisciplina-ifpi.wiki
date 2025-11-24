@@ -1,4 +1,6 @@
 # 1. Escopo:
+* Nome: Sistema de Controle e Gestão de Ocorrências Escolares.
+
 O Sistema de Controle e Gestão de Ocorrências Escolares será uma plataforma digital 
 que substitui formulários em papel e facilita o registro de advertências. Ele permite que 
 professores registrem online e que responsáveis acompanhem tudo por meio de um 
