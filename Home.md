@@ -75,6 +75,23 @@ todos os envolvidos tenham acesso organizado às informações.
 # 6. Diagrama 
 ## 6.1 imagem
 ## 6.2 Fluxo de casos de uso.
+Ator: Professor  
+
+Fluxo Principal de registro de ocorrências. 
+
+    Professor acessa o sistema com seu login. 
+
+    Seleciona a opção Registrar Ocorrência. 
+
+    Escolhe o aluno na lista. 
+
+    Preenche os detalhes da ocorrência (tipo, descrição, data). 
+
+    Envia o registro. 
+
+    O sistema encaminha a ocorrência para a Coordenação, que decidirá aprovar ou reprovar. 
+
+Ator: Coordenação 
 # 7. Restrições 
 ## 7.1 Restrições de design 
 - Interface deve ser simples e compatível com dispositivos móveis, principalmente 
