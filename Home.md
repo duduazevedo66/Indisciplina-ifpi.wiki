@@ -18,14 +18,11 @@ aluno.
 |   |   |
 |---|---|
 | Item | Descrição |
-|O problema é:| Uso exagerado de papel e comunicação fragmentada entre escola e 
-responsáveis.|
+|O problema é:| Uso exagerado de papel e comunicação fragmentada entre escola e responsáveis.|
 |O que afeta:| Professores, coordenação pedagógica, responsáveis e alunos.|
-|O impacto do problema é:| Perda de documentos, atrasos na comunicação, burocracia 
-e falta de transparência.|
-|Uma solução seria:| Criar um software onde, no ato da matrícula, responsáveis 
-recebem login e senha para acompanhar todas as ocorrências registradas 
-digitalmente.|
+|O impacto do problema é:| Perda de documentos, atrasos na comunicação, burocracia e falta de transparência.|
+|Uma solução seria:| Criar um software onde, no ato da matrícula, responsáveis recebem login e senha para acompanhar todas as ocorrências registradas 
+|   |digitalmente.|
 # 3. Descrição da parte interessada e do usuário
 ## 3.1 Parte interessada 
 |Parte Interessada | Função no Sistema
@@ -36,14 +33,13 @@ comportamento geral dos alunos.|
 |Equipe Técnica:| TI, Manter o sistema funcionando, garantindo segurança, atualizações 
 e integrações.|
 ## 3.2 Usuários do sistema
+|   |   |
+|---|---|
 |Usuário| Função no Sistema | Benefício
-Responsáveis (Pais/Guardião):| Receber notificações, visualizar ocorrências do aluno e 
-realizar assinaturas eletrônicas.|
+Responsáveis (Pais/Guardião):| Receber notificações, visualizar ocorrências do aluno e realizar assinaturas eletrônicas.|
 |Alunos:| Visualizar suas advertências e acompanhar seu histórico de comportamento.|
-|Professores:| Registrar advertências de forma digital e rápida. (Aparece como usuário e 
-como parte interessada, pois usa o sistema diretamente.)|
-|Coordenação:| Gerenciar e aprovar ocorrências. (Também aparece como interessado e 
-usuário.)|
+|Professores:| Registrar advertências de forma digital e rápida. (Aparece como usuário e como parte interessada, pois usa o sistema diretamente.)|
+|Coordenação:| Gerenciar e aprovar ocorrências. (Também aparece como interessado e usuário.)|
 # 4. Visão Geral do produto
 O Sistema de Controle e Gestão de Ocorrências Escolares será uma plataforma web 
 que centraliza todos os registros disciplinares da instituição. Ele substitui processos 
@@ -55,12 +51,12 @@ futuramente, integrar-se a plataformas já utilizadas pela instituição (como o
 proposta é modernizar o fluxo de advertências, padronizar os registros e garantir que 
 todos os envolvidos tenham acesso organizado às informações.
 ## 4.2 Resumo dos recursos
-• Registro digital de ocorrências e advertências.
-• Acesso exclusivo para responsáveis, professores e coordenação.
-• Histórico completo de cada aluno em formato digital.
-• Notificações automáticas para responsáveis.
-• Área administrativa para análise e validação das ocorrências.
-• Armazenamento seguro e rastreável de todos os registros.
+- Registro digital de ocorrências e advertências.
+- Acesso exclusivo para responsáveis, professores e coordenação.
+- Histórico completo de cada aluno em formato digital.
+- Notificações automáticas para responsáveis.
+- Área administrativa para análise e validação das ocorrências.
+- Armazenamento seguro e rastreável de todos os registros.
 # 5. Funcionalidades 
 - Cadastro de alunos e responsáveis no ato da matrícula.
 - Login individual para professores, responsáveis e coordenação.
