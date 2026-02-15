@@ -70,6 +70,7 @@ todos os envolvidos tenham acesso organizado às informações.
 - Geração de relatórios para a gestão escolar (direção geral e direção de ensino)
 # 6. Diagrama 
 ## 6.1 imagem
+![alt](url)
 ## 6.2 Fluxo de casos de uso.
 Ator: Professor  
 
