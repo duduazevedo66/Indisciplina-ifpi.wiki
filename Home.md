@@ -90,6 +90,10 @@ Fluxo Principal de registro de ocorrências.
 Ator: Coordenação 
 
     Acessa o sistema de forma coordenada e também ter acesso a outras funcionalidades oriundas do mesmo.
+
+Situação: Visualizar medidas atuais
+
+    O sistema em questão irá listar todas as advertências e punições válidas atribuídas aos discentes.
 # 7. Restrições 
 ## 7.1 Restrições de design 
 - Interface deve ser simples e compatível com dispositivos móveis, principalmente 
