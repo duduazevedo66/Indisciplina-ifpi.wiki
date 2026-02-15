@@ -88,6 +88,8 @@ Fluxo Principal de registro de ocorrências.
     O sistema encaminha a ocorrência para a Coordenação, que decidirá aprovar ou reprovar. 
 
 Ator: Coordenação 
+
+    Acessa o sistema de forma coordenada e também ter acesso a outras funcionalidades oriundas do mesmo.
 # 7. Restrições 
 ## 7.1 Restrições de design 
 - Interface deve ser simples e compatível com dispositivos móveis, principalmente 
