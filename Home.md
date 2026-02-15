@@ -71,10 +71,29 @@ todos os envolvidos tenham acesso organizado às informações.
 # 6. Diagrama
 ## 6.1 Diagrama de classes 
 
+<div align-"center">
+<img src="https://github.com/user-attachments/assets/2d917a05-c4f3-4356-a7b4-94be947b4b00" width="1000px"
+</div>
+
+## Informações de cada classes
+|   |   |   |
+|---|---|---|
+| Classe | Atributos | Descrição |
+|Aluno| matricula, turma, curso, responsável| Representação do aluno envolvido |
+|Coordenador| disciplina, turmas | Cargo do Servidor |
+|Professor| disciplina, turmas | Cargo do Servidor |
+|Pessoa| id, login, senha, nome, email, contato | É a superclasse que representa qualquer individuo que interage com o sistema escolar|
+|Curso| nome, coordenador | Curso onde o aluno está matriculado  |
+|Turma| id, nome, ano, curso | Classe usada para agrupar os alunos que compartilham das mesmas disciplnas e periodo |
+|Penalidade| id, tipo, descrição, dataInicial, dataFinal, status, ocorrencia | Representa a consequência aplicada a um aluno após uma ocorrência disciplinar ser aprovada |
+|HistóricoAluno| id, dataAlterações, ação, detalhes | Registro cronológico da vida disciplinar do aluno |
+|Assinatura| id, dataAssinatura, status| Representa a confirmação eletrônica de que o responsável está ciente sobre a ocorrência |
+
 ## 6.2 Diagrama de casos de uso
 <div align-"center">
 <img src="https://github.com/user-attachments/assets/b73faeab-1d4f-439c-8f85-92e932212f8f" width="600px"
 </div>
+
 
 ## 6.3 Fluxo de casos de uso.
 ## Ator: Professor  
