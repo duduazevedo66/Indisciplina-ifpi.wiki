@@ -75,7 +75,7 @@ todos os envolvidos tenham acesso organizado às informações.
 <img src="https://github.com/user-attachments/assets/2d917a05-c4f3-4356-a7b4-94be947b4b00" width="1000px"
 </div>
 
-## Informações de cada classes
+## Catálogo de classes
 |   |   |   |
 |---|---|---|
 | Classe | Atributos | Descrição |
