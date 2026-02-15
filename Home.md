@@ -21,17 +21,16 @@ aluno.
 |O problema é:| Uso exagerado de papel e comunicação fragmentada entre escola e responsáveis.|
 |O que afeta:| Professores, coordenação pedagógica, responsáveis e alunos.|
 |O impacto do problema é:| Perda de documentos, atrasos na comunicação, burocracia e falta de transparência.|
-|Uma solução seria:| Criar um software onde, no ato da matrícula, responsáveis recebem login e senha para acompanhar todas as ocorrências registradas 
-|   |digitalmente.|
+|Uma solução seria:| Criar um software onde, no ato da matrícula, responsáveis recebem login e senha para acompanhar todas as ocorrências registradas digitalmente.|
 # 3. Descrição da parte interessada e do usuário
 ## 3.1 Parte interessada 
+|   |   |
+|---|---|
 |Parte Interessada | Função no Sistema
 |Professores:| Registrar ocorrências disciplinares e acompanhar os registros dos alunos.|
 |Coordenação:| Revisar, validar e aplicar penalidades conforme as regras da instituição.|
-|Gestão Escolar:| Direção, Supervisionar o sistema, analisar relatórios e acompanhar o 
-comportamento geral dos alunos.|
-|Equipe Técnica:| TI, Manter o sistema funcionando, garantindo segurança, atualizações 
-e integrações.|
+|Gestão Escolar:| Direção, Supervisionar o sistema, analisar relatórios e acompanhar o comportamento geral dos alunos.|
+|Equipe Técnica:| TI, Manter o sistema funcionando, garantindo segurança, atualizações e integrações.|
 ## 3.2 Usuários do sistema
 |   |   |
 |---|---|
@@ -40,6 +39,7 @@ Responsáveis (Pais/Guardião):| Receber notificações, visualizar ocorrências
 |Alunos:| Visualizar suas advertências e acompanhar seu histórico de comportamento.|
 |Professores:| Registrar advertências de forma digital e rápida. (Aparece como usuário e como parte interessada, pois usa o sistema diretamente.)|
 |Coordenação:| Gerenciar e aprovar ocorrências. (Também aparece como interessado e usuário.)|
+|Gestão Escolar:|  Irá acompanhar o uso do sistema pelas outras partes e também monitorar as estatísticas disciplinares através de um filtro por turma ou curso (Aparece como interessado, pois facilitará até mesmo o monitoramento)|
 # 4. Visão Geral do produto
 O Sistema de Controle e Gestão de Ocorrências Escolares será uma plataforma web 
 que centraliza todos os registros disciplinares da instituição. Ele substitui processos 
@@ -68,11 +68,16 @@ todos os envolvidos tenham acesso organizado às informações.
 - Painel administrativo com visão geral dos registros.
 - Assinatura ou confirmação eletrônica do responsável.
 - Geração de relatórios para a gestão escolar (direção geral e direção de ensino)
-# 6. Diagrama 
-## 6.1 imagem
-![alt](url)
-## 6.2 Fluxo de casos de uso.
-Ator: Professor  
+# 6. Diagrama
+## 6.1 Diagrama de classes 
+
+## 6.2 Diagrama de casos de uso
+<div align-"center">
+<img src="https://github.com/user-attachments/assets/b73faeab-1d4f-439c-8f85-92e932212f8f" width="600px"
+</div>
+
+## 6.3 Fluxo de casos de uso.
+## Ator: Professor  
 
 Fluxo Principal de registro de ocorrências. 
 
@@ -88,13 +93,47 @@ Fluxo Principal de registro de ocorrências.
 
     O sistema encaminha a ocorrência para a Coordenação, que decidirá aprovar ou reprovar. 
 
-Ator: Coordenação 
+## Ator: Coordenação 
 
     Acessa o sistema de forma coordenada e também ter acesso a outras funcionalidades oriundas do mesmo.
+    
+    Ele também valida a ocorrência registrada pelo professor
 
-Situação: Visualizar medidas atuais
+    Tem o poder de recusar a ocorrência com justificativa
 
-    O sistema em questão irá listar todas as advertências e punições válidas atribuídas aos discentes.
+    Caso a ocorrência seja aprovada por ele, a penalidade é gerada
+
+    Tem o poder de suspender a penalidade que está ativa
+
+    Tem o poder de verificar as ocorrências de cada aluno através da filtragem por curso e turma
+
+    Tem acesso completo ao histórico do aluno e confirma a penalidade.
+
+## Ator: Aluno
+
+   Tem o poder de visualizar as penalidades aplicadas a ele.
+
+   Consegue visualizar as advertências recebidas
+
+   E também consegue acompanhar todo o próprio histórico escolar
+
+## Ator: Responsável
+
+   Confirma que tem noção da ocorrência com a assinatura eletrônica
+
+   Consegue visualizar todas as ocorrências existentes do seu dependente
+
+   Recebe a notificação automaticamente sobre as ocorrências recebidas pelo seu dependente
+
+## Ator: Gestão Escolar
+
+   Consegue acompanhar o uso do sistema pelas outras partes
+
+   Visualiza relatórios de ocorrências e penalidades
+
+   Consegue também monitorar as estatísticas disciplinares através de um filtro por turma ou curso
+
+   
 # 7. Restrições 
 ## 7.1 Restrições de design 
 - Interface deve ser simples e compatível com dispositivos móveis, principalmente 
